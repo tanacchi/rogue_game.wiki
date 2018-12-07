@@ -1,1 +1,3 @@
-# rogue_game
+## rogue_game とは
+## 開発理念
+## ゲーム画面解説
