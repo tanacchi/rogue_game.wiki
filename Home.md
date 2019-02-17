@@ -28,6 +28,17 @@
 
 要するに作者の自己満足です。
 
+## バージョン
+バージョン番号は
+`${MAJOR}.${MINOR}.${PATCH}`
+の表記で、以下の規則に従います。
+
+Number | Description
+---|---
+`MAJOR` | [Release Plan](https://github.com/tanacchi/rogue_game/issues/26)に基づき作者が手動で決定する。
+`MINOR` | 開発を進めていく中で、ユーザー目線での使用感に変化が感じられると判断されたタイミングで更新する。
+`PATCH` | 気分。`master` ブランチにマージされたタイミング。
+
 ## ゲーム画面解説
 書くの面倒なのでとりあえず [Wiki](https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%82%B0) 見てください。
 
